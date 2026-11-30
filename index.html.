@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechLaunch - صفحة الهبوط</title>
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+    <!-- TODO 1: شريط تنقل ثابت باستخدام Flexbox -->
+    <header class="navbar">
+        <div class="logo">TechLaunch</div>
+        <nav aria-label="التنقل الرئيسي">
+            <ul class="nav-links">
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#features">المميزات</a></li>
+                <li><a href="#testimonials">الآراء</a></li>
+                <li><a href="#footer">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- TODO 2: القسم الرئيسي (Hero) -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1>اصنع شيئًا مذهلًا</h1>
+                <p>المنصة الحديثة لمطوري الويب. أطلق مشاريعك أسرع، وتوسّع بشكل أفضل، وأسعد مستخدميك.</p>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn btn-primary">ابدأ الآن</a>
+                    <a href="#footer" class="btn btn-secondary">اعرف المزيد</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TODO 3: قسم المميزات (شبكة من 3 أعمدة) -->
+        <section id="features" class="features-section">
+            <div class="section-header">
+                <h2>لماذا تختارنا</h2>
+                <p>كل ما تحتاجه لبناء مواقع حديثة</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">⚡</div>
+                    <h3>سريع كالبرق</h3>
+                    <p>أداء محسّن يتم تحميله في أجزاء من الثانية. سيحب مستخدموك هذه السرعة.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">🔒</div>
+                    <h3>آمن من البداية</h3>
+                    <p>حماية بمستوى الشركات الكبرى في كل طبقة. نَم مطمئنًا.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">🚀</div>
+                    <h3>سهل النشر</h3>
+                    <p>نشر بنقرة واحدة على أي مزود سحابي. لا تحتاج إلى خبرة في DevOps.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- TODO 4: آراء العملاء (صف Flexbox) -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="section-header">
+                <h2>ماذا يقول الناس</h2>
+            </div>
+
+            <div class="testimonials-row">
+                <article class="testimonial-card">
+                    <p class="quote">"غيّرت هذه المنصة طريقة بنائنا للمنتجات. انخفض وقت التطوير لدينا إلى النصف."</p>
+                    <div class="client-info">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson" class="customer-img">
+                        <div>
+                            <h3>سارة جونسون</h3>
+                            <span>المديرة التقنية، TechCorp</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <p class="quote">"أفضل تجربة تطوير مررت بها. مرتبة، سهلة الفهم، وقوية."</p>
+                    <div class="client-info">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmed Hassan" class="customer-img">
+                        <div>
+                            <h3>أحمد حسن</h3>
+                            <span>كبير المطورين، StartupXYZ</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <p class="quote">"نقلنا بنيتنا التقنية كاملة خلال عطلة نهاية أسبوع واحدة. توثيق رائع!"</p>
+                    <div class="client-info">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Maria Garcia" class="customer-img">
+                        <div>
+                            <h3>ماريا غارسيا</h3>
+                            <span>المؤسِّسة، WebFlow</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- TODO 5: التذييل (شبكة من 3 أعمدة) -->
+    <footer id="footer" class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#features">المميزات</a></li>
+                    <li><a href="#features">الأسعار</a></li>
+                    <li><a href="#features">التوثيق</a></li>
+                    <li><a href="#testimonials">المدونة</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>من نحن</h3>
+                <p>TechLaunch منصة حديثة لتطوير الويب، صُممت للمطورين الذين يهتمون بالسرعة والأمان والبساطة. تأسست عام 2024.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>تواصل معنا</h3>
+                <ul class="social-links">
+                    <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+                    <li><a href="https://github.com/yosof123" target="_blank">GitHub</a></li>
+                    <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://discord.com" target="_blank">Discord</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechLaunch. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
